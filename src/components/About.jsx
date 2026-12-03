@@ -8,6 +8,7 @@ const details = [
   { label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
   { label: 'Location', value: profile.location },
   { label: 'Nationality', value: 'Filipino' },
+  { label: 'Languages', value: 'Tagalog, English' },
 ];
 
 export default function About() {
