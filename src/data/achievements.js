@@ -50,7 +50,7 @@ export const achievements = {
       image: 'images/certificates/grade-9-with-honors-2020.jpg',
     },
   ],
-  technical: [
+  trainingSeminars: [
     {
       id: 'student-development-program-sdp-2026',
       title: 'Student Development Program (SDP) - Certificate of Completion',
@@ -65,6 +65,22 @@ export const achievements = {
       year: '2026',
       image: 'images/certificates/problem-solving-innovation-job-ready-wadhwani-2026.png',
     },
+    {
+      id: 'generative-ai-camp-2024',
+      title: 'Certificate of Participation - Generative AI Camp',
+      issuer: 'AWS Cloud Club - T.I.P. Manila',
+      year: '2024',
+      image: 'images/certificates/aws-generative-ai-camp-participation-2024.png',
+    },
+    {
+      id: 'ntf-elcac-orientation-2023',
+      title: 'National Service Training Program (NSTP) - Civic Welfare Training Service: NTF-ELCAC Orientation',
+      issuer: 'T.I.P. Manila',
+      year: '2023',
+      image: 'images/certificates/ntf-elcac-orientation-tip-manila-2023.png',
+    },
+  ],
+  technical: [
     {
       id: 'github-copilot-ai-pair-programming-2026',
       title: 'GitHub Copilot: AI Pair Programming',
@@ -92,13 +108,6 @@ export const achievements = {
       issuer: 'HackerRank',
       year: '2026',
       image: 'images/certificates/hackerrank-sql-basic-2026.png',
-    },
-    {
-      id: 'generative-ai-camp-2024',
-      title: 'Certificate of Participation - Generative AI Camp',
-      issuer: 'AWS Cloud Club - T.I.P. Manila',
-      year: '2024',
-      image: 'images/certificates/aws-generative-ai-camp-participation-2024.png',
     },
     {
       id: 'freecodecamp-responsive-web-design-2023',

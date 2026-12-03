@@ -133,6 +133,7 @@ export default function Achievements() {
   const [selectedItem, setSelectedItem] = useState(null);
   const closePreview = useCallback(() => setSelectedItem(null), []);
   const academicItems = achievements.academic.filter((item) => item.image || item.pdf);
+  const trainingItems = achievements.trainingSeminars.filter((item) => item.image || item.pdf);
   const technicalItems = achievements.technical.filter((item) => item.image || item.pdf);
 
   return (
@@ -147,7 +148,7 @@ export default function Achievements() {
           ACHIEVEMENTS
         </h2>
         <p className="achievements-subtitle">
-          Here are some academic milestones and technical certifications earned through learning and experience.
+          Academic milestones, training and seminars, and technical certifications earned through learning and experience.
         </p>
       </header>
 
@@ -165,6 +166,27 @@ export default function Achievements() {
                 key={item.id || `${item.title}-${item.year || ''}`}
                 item={item}
                 kind="academic"
+                onPreview={setSelectedItem}
+              />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {trainingItems.length > 0 && (
+        <section
+          className="achievement-category achievement-category--training"
+          aria-labelledby="training-seminars-title"
+        >
+          <h3 className="achievement-category-title" id="training-seminars-title">
+            TRAINING / SEMINARS
+          </h3>
+          <div className="achievement-grid">
+            {trainingItems.map((item) => (
+              <AchievementCard
+                key={item.id || `${item.title}-${item.year || ''}`}
+                item={item}
+                kind="training"
                 onPreview={setSelectedItem}
               />
             ))}
