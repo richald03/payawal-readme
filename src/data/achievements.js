@@ -15,25 +15,11 @@ export const achievements = {
       image: 'images/certificates/tip-nstp-community-outreach-2024.jpg',
     },
     {
-      id: 'hiraya-esports-2023',
-      title: '2nd Place - Hiraya E-Sports',
-      institution: 'AMA Computer Learning Center College of Manila',
-      year: '2023',
-      image: 'images/certificates/hiraya-esports-second-place-2023.jpg',
-    },
-    {
-      id: 'parol-making-contest-2022',
-      title: "Participation - Paskong ACLCian's Parol Making Contest",
+      id: 'aclc-academic-excellence-with-honors-92-percent-2022',
+      title: 'Academic Excellence - With Honors (92% GPA)',
       institution: 'ACLC College of Manila',
       year: '2022',
-      image: 'images/certificates/parol-making-contest-2022.jpg',
-    },
-    {
-      id: 'united-nation-pageant-2022',
-      title: 'United Nation Pageant - Participation and Mr. United Nation Award',
-      institution: 'ACLC College of Manila',
-      year: '2022',
-      image: 'images/certificates/united-nation-pageant-2022.jpg',
+      image: 'images/certificates/aclc-academic-excellence-92-percent-2022.jpg',
     },
     {
       id: 'aclc-academic-excellence-with-honors-2022',
@@ -65,6 +51,20 @@ export const achievements = {
     },
   ],
   technical: [
+    {
+      id: 'student-development-program-sdp-2026',
+      title: 'Student Development Program (SDP) - Certificate of Completion',
+      issuer: 'T.I.P. Manila Career Center',
+      year: 'S.Y. 2026-2027',
+      image: 'images/certificates/student-development-program-sdp-tip-2026.png',
+    },
+    {
+      id: 'problem-solving-innovation-job-ready-2026',
+      title: 'Problem Solving and Innovation - Job Ready',
+      issuer: 'Skills Development Network / Wadhwani Foundation',
+      year: '2026',
+      image: 'images/certificates/problem-solving-innovation-job-ready-wadhwani-2026.png',
+    },
     {
       id: 'github-copilot-ai-pair-programming-2026',
       title: 'GitHub Copilot: AI Pair Programming',
